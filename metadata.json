@@ -1,0 +1,8 @@
+{
+  "name": "IniMed Hospital Management System",
+  "description": "A modern, production-grade multi-role hospital management system with a precision-focused medical interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
